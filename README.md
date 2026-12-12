@@ -8,8 +8,8 @@ A responsive two-view wedding invitation experience.
 
 ## Add the supplied photos
 Place the two supplied image files in the `assets` folder using these exact names:
-- `assets/couple.jpg` — the bride and groom cutout/photo.
-- `assets/invitation.jpg` — the original invitation-card image.
+- `assets/couple.webp` — the bride and groom cutout/photo (from WhatsApp Image 2026-12-12 at 12.21.29 AM.png).
+- `assets/invitation.jpeg` — the original invitation-card image (from WhatsApp Image 2026-12-11 at 8.45.44 PM.jpeg).
 
 The page includes a styled fallback invitation if the original card image is not present.
 
